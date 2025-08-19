@@ -1,5 +1,5 @@
 import React from "react";
-import Typical from "react-typical";
+import { Typewriter } from "react-simple-typewriter";
 import ScrollService from "../../../utilities/ScrollService";
 import "./Profile.css";
 
@@ -36,31 +36,28 @@ export default function Profile() {
               {" "}
               <h1>
                 {" "}
-                <Typical
-                  loop={Infinity}
-                  steps={[
+                <Typewriter
+                  words={[
                     "Crafting Logic with C/C++ and Python 🛠️",
-                    1000,
                     "Designing Stunning UIs with HTML | CSS | JS 🎨",
-                    1000,
                     "Building Interactive Apps with React JS ⚛️",
-                    1000,
                     "Styling Seamlessly with Bootstrap 💅",
-                    1000,
                     "Mastering Code with Git and GitHub 🚀",
-                    1000,
                     "Securing Systems on Linux Servers 🐧",
-                    1000,
                     "Scaling Solutions with Amazon Web Services ☁️",
-                    1000,
                     "Powering Backends with Django/Flask and DRF ⚙️",
-                    1000,
                     "Querying Data with SQL, SQLite and PostgreSQL 📊",
-                    1000,
                     "Innovating with AI and Generative AI 🤖",
-                    1000,
                   ]}
+                  loop={0} // 0 = infinite
+                  cursor
+                  cursorStyle="|"
+                  typeSpeed={70}
+                  deleteSpeed={50}
+                  delaySpeed={2000}
                 />
+
+
 
               </h1>
               </span>

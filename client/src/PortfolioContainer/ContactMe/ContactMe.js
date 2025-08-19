@@ -1,7 +1,8 @@
 
 
 import React, { useState } from "react";
-import Typical from "react-typical";
+import { Typewriter } from "react-simple-typewriter";
+
 import axios from "axios";
 import { toast } from "react-toastify";
 
@@ -81,7 +82,15 @@ export default function ContactMe(props) {
       <div className="central-form">
         <div className="col">
           <h2 className="title">
-            <Typical loop={Infinity} steps={["Get In Touch 📧", 1000]} />
+            <Typewriter
+              words={["Get In Touch 📧"]}
+              loop={0}  // 0 = infinite loop
+              cursor
+              cursorStyle="|"
+              typeSpeed={70}
+              deleteSpeed={50}
+              delaySpeed={2000}
+            />
           </h2>{" "}
               <a href="https://www.linkedin.com/in/hammad-ali-khan-317173308/">
                 <i className="fa fa-linkedin"></i>
